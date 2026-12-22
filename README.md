@@ -1,5 +1,3 @@
-# Social-media-usage-analysis
-A data analytics project exploring social media usage patterns ,screen time, and digital wellbeing using excel analysis and visualizations.
 # Social Media Usage & Digital Wellbeing Analysis
 
 A data analytics project exploring social media usage patterns, screen time, and digital wellbeing using Microsoft Excel analysis and visualizations.
@@ -9,7 +7,7 @@ This project analyzes a dataset on social media habits and digital wellbeing to 
 
 ## Tools & Skills Used
 * **Microsoft Excel / Google Sheets** (Data cleaning, formatting, formulas)
-* **Functions & Formulas:** ` `AVERAGE`, `MIN`, `MAX`, `COUNTIF`
+* **Functions & Formulas:**  `AVERAGE`, `MIN`, `MAX`, `COUNTIF`
 * **Data Visualization:** Charts & summary tables 
 
 ## Files in This Repository
