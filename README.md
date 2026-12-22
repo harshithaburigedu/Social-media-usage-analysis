@@ -30,4 +30,4 @@ This project analyzes a dataset on social media habits and digital wellbeing to 
 | Screen Time by Age | Screen Time by Occupation |
 | :---: | :---: |
 | ![Screen Time by Age](01_age_screen_time.png) | ![Screen Time by Occupation](02_occupation_screen_time.png)  
-
+> **Note:** This project uses sample/synthetic data created solely for educational and portfolio demonstration purposes. It does not represent real-world survey results.
