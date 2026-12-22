@@ -17,4 +17,17 @@ This project analyzes a dataset on social media habits and digital wellbeing to 
 * Average daily screen time across the dataset is 2.96 hours.
 * The most frequently used platform is Instagram.
 * Higher screen time appears to correlate with lower digital wellbeing (-0.96).
+## Visualizations
+
+### Dashboard Overview
+![Dashboard Overview](00_dashboard_overview.png)
+
+### Key Charts
+| Screen Time vs. Wellbeing | Platform Popularity |
+| :---: | :---: |
+| ![Screen Time vs. Wellbeing](07_screen_time_vs_wellbeing.png) | ![Platform Popularity](03_platform_popularity.png) |
+
+| Screen Time by Age | Screen Time by Occupation |
+| :---: | :---: |
+| ![Screen Time by Age](01_age_screen_time.png) | ![Screen Time by Occupation](02_occupation_screen_time.png)  
 
